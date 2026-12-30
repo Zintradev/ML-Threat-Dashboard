@@ -1,5 +1,9 @@
 # ML Threat Dashboard
 
+[![Docker Build Check](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/docker-check.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/docker-check.yml)
+[![Backend CI (Python)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/backend-ci.yml)
+[![Frontend CI (React/TypeScript)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/frontend-ci.yml)
+
 A real-time cybersecurity dashboard that captures web traffic via proxy and analyzes it using Machine Learning to detect threats like SQL Injection, XSS, and DoS.
 
 ## Architecture
