@@ -1,5 +1,9 @@
 # ML Threat Dashboard
 
+[![Docker Build Check](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/docker-check.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/docker-check.yml)
+[![Backend CI (Python)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/backend-ci.yml)
+[![Frontend CI (React/TypeScript)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/Zintradev/ML-Threat-Dashboard/actions/workflows/frontend-ci.yml)
+
 A real-time cybersecurity dashboard that captures web traffic via proxy and analyzes it using Machine Learning to detect threats like SQL Injection, XSS, and DoS.
 
 ## Architecture
@@ -51,3 +55,5 @@ npm start
 1. Click "Start MITMProxy & Scan" on the Dashboard.
 2. Configure your browser proxy to 127.0.0.1:8080.
 3. Browse websites; the dashboard will analyze traffic in real-time.
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/zintradev/ml-threat-dashboard?utm_source=readme&utm_medium=badge)
